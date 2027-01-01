@@ -13,6 +13,7 @@ import vitPhoto from '../assets/vit-icimtech.jpg';
 import runaDashboard from '../assets/runa-dashboard.jpg';
 import runaPresentation from '../assets/runa-presentation.jpg';
 import runaQna from '../assets/runa-qna.jpg';
+import runaCertificate from '../assets/runa-certificate.jpg';
 import katEticket from '../assets/kat-eticket.jpg';
 import katScanner from '../assets/kat-scanner.png';
 
@@ -25,14 +26,20 @@ export const projectData = [
       { src: runaPresentation, alt: 'Our team presenting Runa to the judging panel in the finals' },
       { src: runaDashboard, alt: 'The Runa dashboard, Stats page' },
       { src: runaQna, alt: 'Presenting the Runa Notebook of learned SOP rules during the Q&A' },
+      {
+        src: runaCertificate,
+        alt: 'Finalist certificate for Nathanael Setiorahardjo: Agentic AI Hackathon 2026 Final Demo Day, 31 October 2026, Intelligent Supply Chain',
+        fit: 'contain',
+        bg: '#ffffff',
+      },
     ],
     role: 'Developer & Presenter (roles shared evenly)',
     team: 'Jiovanny Lim, Aviel Aquino',
-    event: 'SAP x AWS AI Agentic Hackathon, 31 Oct 2026',
+    event: 'Agentic AI Hackathon 2026, Final Demo Day, 31 Oct 2026',
     result: 'Finalist, top 40 teams',
     title: 'Runa',
     challenge:
-      'A multi-agent AI system that turns logistics chat messages into SAP records as they happen. It reasons over company SOPs, driver working hours, accidents and weather, then gives supervisors clear options when a decision needs a person. Built for the SAP x AWS AI Agentic Hackathon, where our team reached the finals as one of the top 40 teams, in a field that included lecturers and master\'s students. The three of us shared the work evenly, building every part together and presenting to the judges as a team.',
+      'A multi-agent AI system that turns logistics chat messages into SAP records as they happen. It reasons over company SOPs, driver working hours, accidents and weather, then gives supervisors clear options when a decision needs a person. Built for the Agentic AI Hackathon 2026, where our team reached the finals as one of the top 40 teams, in a field that included lecturers and master\'s students. The three of us shared the work evenly, building every part together and presenting to the judges as a team.',
     highlights: [
       'The Listener reads text, voice notes and photos from an operations chat and keeps only real business events, such as a delivery delay.',
       'The Resolver matches vague references like "PO yang kemarin" to SAP master data and scores its own confidence.',
@@ -63,7 +70,7 @@ export const projectData = [
     ],
     role: 'Sole Developer',
     event: 'Konser Akhir Tahun XI, Grahaswara UNTAR, 20 Dec 2026',
-    status: 'Live, 53 buyers so far (Nov 2026), about 400 expected', // update as sales grow
+    status: 'Used for the concert on 20 Dec 2026, 334 buyers',
     title: 'KAT XI Ticketing System',
     challenge:
       'The ticketing system for Konser Akhir Tahun XI, the annual concert of Bersama Dalam Musik. I built and deployed it solo on Google Apps Script and Google Sheets: it takes orders, emails e-tickets with QR codes, and checks guests in at the door through a scanner web app.',
