@@ -35,11 +35,11 @@ export const projectData = [
     ],
     role: 'Developer & Presenter (roles shared evenly)',
     team: 'Jiovanny Lim, Aviel Aquino',
-    event: 'SAP x AWS AI Agentic Hackathon, 31 Oct 2026',
+    event: 'Agentic AI Hackathon 2026, Final Demo Day, 31 Oct 2026',
     result: 'Finalist, top 40 teams',
     title: 'Runa',
     challenge:
-      'A multi-agent AI system that turns logistics chat messages into SAP records as they happen. It reasons over company SOPs, driver working hours, accidents and weather, then gives supervisors clear options when a decision needs a person. Built for the SAP x AWS AI Agentic Hackathon, where our team reached the finals as one of the top 40 teams, in a field that included lecturers and master\'s students. The three of us shared the work evenly, building every part together and presenting to the judges as a team.',
+      'A multi-agent AI system that turns logistics chat messages into SAP records as they happen. It reasons over company SOPs, driver working hours, accidents and weather, then gives supervisors clear options when a decision needs a person. Built for the Agentic AI Hackathon 2026, where our team reached the finals as one of the top 40 teams, in a field that included lecturers and master\'s students. The three of us shared the work evenly, building every part together and presenting to the judges as a team.',
     highlights: [
       'The Listener reads text, voice notes and photos from an operations chat and keeps only real business events, such as a delivery delay.',
       'The Resolver matches vague references like "PO yang kemarin" to SAP master data and scores its own confidence.',
