@@ -22,8 +22,8 @@ export const leadershipData = [
     bullets: [
       'Led a cross-functional student music organization of around 300 members, with a 40-person activist team across BINUS regions.',
       "Overhauled BDM's operational foundation, introducing the first SOP and archive system.",
-      "Restored the organization's standing with the university, repaired cross-organizational relationships, and grew active player turnout to a record 35.",
-      'Restructured administrative responsibilities with the executive team (Nobertus & Rafael Shira) to commit to a modern orchestra identity.',
+      "Restored the organization's standing with the university, repaired cross-organizational relationships, and grew active player turnout to a record 45.",
+      'Restructured administrative responsibilities with the executive team to commit to a modern orchestra identity.',
     ],
   },
   {
