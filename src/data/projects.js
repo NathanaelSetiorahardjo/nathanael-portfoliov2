@@ -70,7 +70,7 @@ export const projectData = [
     ],
     role: 'Sole Developer',
     event: 'Konser Akhir Tahun XI, Grahaswara UNTAR, 20 Dec 2026',
-    status: 'Live, 53 buyers so far (Nov 2026), about 400 expected', // update as sales grow
+    status: 'Used for the concert on 20 Dec 2026, 334 buyers',
     title: 'KAT XI Ticketing System',
     challenge:
       'The ticketing system for Konser Akhir Tahun XI, the annual concert of Bersama Dalam Musik. I built and deployed it solo on Google Apps Script and Google Sheets: it takes orders, emails e-tickets with QR codes, and checks guests in at the door through a scanner web app.',
