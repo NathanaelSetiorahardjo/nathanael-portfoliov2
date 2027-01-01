@@ -13,6 +13,7 @@ import vitPhoto from '../assets/vit-icimtech.jpg';
 import runaDashboard from '../assets/runa-dashboard.jpg';
 import runaPresentation from '../assets/runa-presentation.jpg';
 import runaQna from '../assets/runa-qna.jpg';
+import runaCertificate from '../assets/runa-certificate.jpg';
 import katEticket from '../assets/kat-eticket.jpg';
 import katScanner from '../assets/kat-scanner.png';
 
@@ -25,6 +26,12 @@ export const projectData = [
       { src: runaPresentation, alt: 'Our team presenting Runa to the judging panel in the finals' },
       { src: runaDashboard, alt: 'The Runa dashboard, Stats page' },
       { src: runaQna, alt: 'Presenting the Runa Notebook of learned SOP rules during the Q&A' },
+      {
+        src: runaCertificate,
+        alt: 'Finalist certificate for Nathanael Setiorahardjo: Agentic AI Hackathon 2026 Final Demo Day, 31 October 2026, Intelligent Supply Chain',
+        fit: 'contain',
+        bg: '#ffffff',
+      },
     ],
     role: 'Developer & Presenter (roles shared evenly)',
     team: 'Jiovanny Lim, Aviel Aquino',
