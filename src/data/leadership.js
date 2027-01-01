@@ -30,11 +30,11 @@ export const leadershipData = [
     id: 'gsa',
     title: 'Google Student Ambassador',
     org: 'GSA 2026 Program',
-    date: 'Apr 2026 – Present',
+    date: 'Apr 2026 – Nov 2026',
     image: gsaPhoto,
     bullets: [
-      'Representing BINUS University in the GSA 2026 cycle.',
-      'Creating and managing tech-focused content as part of the ambassador program.',
+      'Represented BINUS University in the GSA 2026 cycle.',
+      'Created and managed tech-focused content as part of the ambassador program.',
     ],
   },
   {
