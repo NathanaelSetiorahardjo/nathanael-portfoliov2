@@ -8,7 +8,7 @@ import Reveal from '../ui/Reveal';
 
 export default function RoleLog({ items }) {
   const ref = useRef(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start 85%', 'end 60%'] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start 85%', 'end end'] });
   const draw = useSpring(scrollYProgress, { stiffness: 200, damping: 30, restDelta: 0.001 });
 
   return (
