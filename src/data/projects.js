@@ -154,12 +154,29 @@ export const projectData = [
     featured: false,
     category: 'ai-research',
     image: vitPhoto,
-    role: 'Lead AI Researcher',
+    role: 'Lead AI Researcher, first author',
+    team: 'Gavinn Aloys, Ivan Sebastian Edbert, Samson Ndruru (Binus University)',
+    event: 'ICIMTech 2026, International Conference on Information Management and Technology, Aug 2026',
+    result: 'Published in the IEEE conference proceedings, pp. 731-736',
     title: 'Progressive Window Expansion (ViT)',
     challenge:
-      'Addressing the data-hungry nature of Vision Transformers by improving how they learn spatial relationships during early training epochs through a progressive window attention curriculum.',
-    tags: ['Deep Learning', 'PyTorch', 'Vision Transformers'],
-    links: [],
+      'Our paper "Thinking Inside the Box: Progressive Window Expansion for Data-Efficient Vision Transformers". Vision Transformers reason well about a whole image, but they have no built-in sense of which pixels are close together, so they struggle when training data is limited. Earlier fixes change the architecture for good or add new parameters. We propose Inductive Bias Warming instead: a temporary locality constraint inside self-attention that adds no parameters and leaves the model unchanged once training is done.',
+    highlights: [
+      'Training starts with strict local attention windows, which widen step by step until attention covers the whole image.',
+      'The model learns spatial structure from local to global, with no extra trainable parameters and no permanent change to its architecture.',
+      'On CIFAR-100, accuracy improved by 1.75 percent on the full dataset and by 3.42 percent with only 10 percent of the data.',
+      'Ablation studies show the gain comes from the gradual expansion itself, not from restricting attention alone.',
+      'Splitting attention into physical windows keeps the cost at O(N·W²), up to 1,024 times more efficient than quadratic masking at practical resolutions.',
+    ],
+    tags: ['Deep Learning', 'PyTorch', 'Vision Transformers', 'Self-Attention'],
+    links: [
+      { name: 'IEEE Xplore', url: 'https://doi.org/10.1109/icimtech202671078.2026.11698939' },
+      {
+        name: 'ResearchGate',
+        url: 'https://www.researchgate.net/publication/414922404_Thinking_Inside_the_Box_Progressive_Window_Expansion_for_Data-Efficient_Vision_Transformers',
+      },
+      { name: 'EurekaMag', url: 'https://eurekamag.com/research/112/043/112043465.php' },
+    ],
   },
   {
     id: 'lane-guard',
